@@ -9,9 +9,15 @@ repo_url = "https://github.com/zehengl/ezapi-yelp"
 minify_html = true
 minify_css = true
 
+[project.plugins.glightbox]
+auto = true
+auto_caption = false
+caption_position = "bottom"
+
 [project.plugins.git-revision-date-localized]
 type = "timeago"
 enable_creation_date = true
+fallback_to_build_date = true
 
 [project.theme]
 variant = "classic"
